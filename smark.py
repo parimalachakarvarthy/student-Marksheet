@@ -70,3 +70,14 @@ cursor.execute(query,del_id)
 conn.commit()
 print("Delete the data successfully")
 conn.close()
+
+---------------------Database coding------------
+----------Student Marksheet System Using Python and SQL-----
+---------StudentMarksheet DB Creation-----
+create database studentmarksheet
+-----StudentMark Table Creation---------
+create table studentmark(stud_id int primary key,s_name varchar(100),
+Tamil int,English int,Maths int,Total int,Average float,Result varchar(10))
+select * from studentmark
+select count(*) as Totalstudent from studentmark 
+
